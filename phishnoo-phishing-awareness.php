@@ -3,7 +3,7 @@
  * Plugin Name:       Phishnoo Phishing Awareness
  * Plugin URI:        https://api.phishnoo.nl/docs/wordpress/
  * Description:       Phishing awareness for your WordPress admin team: a local checker for suspicious links and message text, a short guide on spotting and reporting phishing, a dashboard widget, and an optional view of sample Human Firewall Score data from the Phishnoo Sandbox.
- * Version:           1.0.1
+ * Version:           1.0.2
  * Requires at least: 6.2
  * Requires PHP:      7.4
  * Author:            Eva
@@ -19,7 +19,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'PHISHNOO_PA_VERSION', '1.0.1' );
+define( 'PHISHNOO_PA_VERSION', '1.0.2' );
 define( 'PHISHNOO_PA_FILE', __FILE__ );
 define( 'PHISHNOO_PA_DIR', plugin_dir_path( __FILE__ ) );
 define( 'PHISHNOO_PA_URL', plugin_dir_url( __FILE__ ) );

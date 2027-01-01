@@ -4,7 +4,7 @@ Tags: phishing, security awareness, security, dashboard
 Requires at least: 6.2
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -41,7 +41,7 @@ A short, practical guide on the settings page covers the warning signs to look f
 
 **Optional Phishnoo Sandbox data**
 
-The plugin can show sample security awareness data from the free [Phishnoo Sandbox](https://api.phishnoo.nl/docs/), a developer service that returns synthetic data from a fictional demo company:
+The plugin can show sample security awareness data from the free Phishnoo Sandbox, a developer service that returns synthetic data from a fictional demo company:
 
 * The Human Firewall Score from Deep Reporting, on a 100-point scale
 * Aggregate results of an example phishing exercise (recipients, reported, clicked)
@@ -54,9 +54,7 @@ The plugin adds nothing to the public side of your website.
 
 = Links =
 
-* [Phishnoo website](https://phishnoo.com/)
-* [Plugin documentation](https://api.phishnoo.nl/docs/wordpress/)
-* [Phishnoo Sandbox API & MCP docs](https://api.phishnoo.nl/docs/)
+[Phishnoo in Dutch (Nederlands)](https://nl.phishnoo.com/)
 
 == Installation ==
 
@@ -96,13 +94,13 @@ This plugin can connect to the Phishnoo Sandbox, a free developer service operat
 
 **Keyless demo (button "Load keyless demo data")**
 
-* Service: Phishnoo Sandbox keyless demo MCP endpoint, [https://api.phishnoo.nl/mcp/chatgpt](https://api.phishnoo.nl/mcp/chatgpt)
+* Service: Phishnoo Sandbox keyless demo MCP endpoint, `https://api.phishnoo.nl/mcp/chatgpt`
 * What is sent: three read requests that name the sample data to return (the Human Firewall Score, example exercise results and training progress). The plugin does not send the pasted text, user accounts, email addresses or site content. As with any web request, the service receives the server's IP address and a user agent string that includes the site address.
 * When: only when an administrator presses the button.
 
 **Sandbox key (button "Load data with saved key")**
 
-* Service: Phishnoo Sandbox REST API, [https://api.phishnoo.nl/v1/](https://api.phishnoo.nl/v1/) (routes /me, /scores, /campaigns, /progress and /threats)
+* Service: Phishnoo Sandbox REST API, `https://api.phishnoo.nl/v1/` (routes /me, /scores, /campaigns, /progress and /threats)
 * What is sent: the sandbox key saved in the settings, as an authorization header, with read requests for the sample data. The plugin does not send the pasted text, user accounts, email addresses or site content. As with any web request, the service receives the server's IP address and a user agent string that includes the site address.
 * When: only when an administrator has saved a sandbox key and presses the button.
 
@@ -110,8 +108,6 @@ The loaded sample data is stored in the WordPress database so it can be shown on
 
 Phishnoo privacy policy: [https://phishnoo.com/privacy/](https://phishnoo.com/privacy/)
 Phishnoo terms: [https://phishnoo.com/terms/](https://phishnoo.com/terms/)
-Phishnoo Sandbox privacy notice: [https://api.phishnoo.nl/privacy](https://api.phishnoo.nl/privacy)
-Phishnoo Sandbox terms: [https://api.phishnoo.nl/terms](https://api.phishnoo.nl/terms)
 
 == Screenshots ==
 
@@ -120,6 +116,9 @@ Phishnoo Sandbox terms: [https://api.phishnoo.nl/terms](https://api.phishnoo.nl/
 3. The dashboard widget with the daily awareness tip.
 
 == Changelog ==
+
+= 1.0.2 =
+* Simplified links.
 
 = 1.0.1 =
 * Added documentation and website links.
