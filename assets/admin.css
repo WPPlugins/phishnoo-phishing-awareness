@@ -1,0 +1,15 @@
+.phishnoo-pa-grid{display:grid;gap:20px;grid-template-columns:minmax(0,2fr) minmax(260px,1fr);margin-top:16px}
+@media (max-width:960px){.phishnoo-pa-grid{grid-template-columns:1fr}}
+.phishnoo-pa-card{background:#fff;border:1px solid #dcdcde;border-radius:6px;padding:16px 20px;margin:0 0 20px}
+.phishnoo-pa-card h2{margin-top:0}
+.phishnoo-pa-inline{display:inline-block;margin:6px 10px 6px 0}
+.phishnoo-pa-result{border-left:4px solid #72aee6;background:#f6f7f7;padding:10px 16px;margin-top:16px}
+.phishnoo-pa-level-medium{border-left-color:#dba617}
+.phishnoo-pa-level-high{border-left-color:#d63638}
+.phishnoo-pa-level-none{border-left-color:#00a32a}
+.phishnoo-pa-finding-high{font-weight:600}
+.phishnoo-pa-links code{word-break:break-all}
+.phishnoo-pa-score{display:flex;align-items:baseline;gap:10px;margin-bottom:4px}
+.phishnoo-pa-score-label{font-weight:600}
+.phishnoo-pa-score-value{font-size:1.6em;font-weight:700}
+.phishnoo-pa-side ul,.phishnoo-pa-card ul{list-style:disc;padding-left:20px}
